@@ -4,7 +4,7 @@ Prácticas y evaluaciones de la materia de **Bases de Datos** en el **Centro Uni
 
 ## 🛠️ Herramientas
 * **Lenguaje:** SQL
-* **Gestor:** MySQL / MySQL Workbench / VS Code
+* **Gestor:** MySQL Workbench 
 
 ## 📌 Temas cubiertos
 * **Estructura y datos (DDL / DML):** Creación y modificación de bases de datos y tablas, restricciones (`AUTO_INCREMENT`, `TIMESTAMP`) y operaciones CRUD.
